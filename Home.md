@@ -21,6 +21,7 @@ Beispiele:
 - Add optional clock and alarmclock functions to applib (e.g. for timed opening and closing of rollershutters). Separate existing clock code into systemclock module.
 - Add alarmclock to rollershutters
 - extend rollershutter software to support more than one rollershutter
+- automatically reconnect, when socket connection was closed for every kwbrouter and kwbmqttgateway for kwb and mqtt communication
 
 # Planned modules
 - Multi-Rollershutter Controller (HW+sw)
@@ -29,3 +30,16 @@ Beispiele:
 - heater-controller (HW+SW)
 - fs20/fht80_gateway (HW+SW)
 - Light switch controller (HW+SW)
+
+# Planned software
+- simple engineering software
+  Setup new and extend KWB home automation system
+-- Features
+--- Add new modules
+--- list existing modules
+--- upload new firmware to modules
+--- edit module registers
+--- set functionality and sub-funcktionality of modules
+--- export Openhab Item configuration
+--- console based, so it can run on headless RasPi over SSH.
+--- extendable, to be able to add grafical environment
