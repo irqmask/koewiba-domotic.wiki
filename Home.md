@@ -32,14 +32,15 @@ Beispiele:
 - Light switch controller (HW+SW)
 
 # Planned software
-- simple engineering software
-  Setup new and extend KWB home automation system
--- Features
---- Add new modules
---- list existing modules
---- upload new firmware to modules
---- edit module registers
---- set functionality and sub-funcktionality of modules
---- export Openhab Item configuration
---- console based, so it can run on headless RasPi over SSH.
---- extendable, to be able to add grafical environment
+simple engineering software to setup new and extend existing KWB home automation system
+## Features
+- Add new modules
+- list existing modules
+- upload new firmware to modules
+- edit module registers
+- set functionality and sub-funcktionality of modules
+- export Openhab Item configuration
+### General
+- console based, so it can run on headless RasPi over SSH.
+- extendable, to be able to add grafical environment
+
