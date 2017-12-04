@@ -15,3 +15,17 @@ Beispiele:
 
 
 # General TODO
+- Add 24V to bushub_atmega328, _atmega324 and _attiny1634 connectors.
+- Update existing schematics and pcbs using the bushub modules
+- Add very basic roomthermostate
+- Add optional clock and alarmclock functions to applib (e.g. for timed opening and closing of rollershutters). Separate existing clock code into systemclock module.
+- Add alarmclock to rollershutters
+- extend rollershutter software to support more than one rollershutter
+
+# Planned modules
+- Multi-Rollershutter Controller (HW+sw)
+- 8key input (HW+SW)
+- roomthermostate (HW+SW)
+- heater-controller (HW+SW)
+- fs20/fht80_gateway (HW+SW)
+- Light switch controller (HW+SW)
