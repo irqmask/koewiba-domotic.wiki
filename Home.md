@@ -47,6 +47,7 @@ no version has been released yet
 - blind control with timed action. "set blind position" use case applied
 - elektor bus node. "set output" use case applied
 - upload firmware
+- query version information of every module (avr + kwbconfiguration + kwbfirmware (before / after))
 - license text in every source-file
 
 2
