@@ -12,8 +12,6 @@ Beispiele: (siehe auch Version Roadmap)
 - Schalosiensteuerung
 - Markiesensteuerung
 
-# General TODO
-
 # Planned modules
 - Multi-Rollershutter Controller (HW+sw)
 - 8key input (HW+SW)
@@ -28,12 +26,13 @@ no version has been released yet
 # Roadmap of planned versions
 1
 - avr modules: scheduler, gateway, elektor_bus_node, blindctrl
-- os: kwbmonitor, 
-      kwbfirmware (RS232 only), 
-      kwbconfiguration (write/read register, read version, RS232 comm. only), 
-      kwbrouter (RS232 to Ethernet only), 
-      kwbmqttgateway (simple messages, 
-                      shall automatically reconnect when connection is lost)
+- os: 
+  - kwbmonitor, 
+  - kwbfirmware (RS232 comm. only), 
+  - kwbconfiguration (console based, so it can run on headless RasPi over SSH, write/read register, read version, RS232 comm. only), 
+  - kwbrouter (RS232 to Ethernet only), 
+  - kwbmqttgateway (simple messages, 
+                    shall automatically reconnect when connection is lost)
 - description of "set blind position" use case
 - description of "set output" use case
 - blind control with timed action. "set blind position" use case applied
@@ -59,7 +58,7 @@ no version has been released yet
 4 
 - LED stripe control 2 channels
 - 5 channel blind control: extend software to support more than one rollershutter
-- Documentytion of bus protocol
+- Documentation of bus protocol
 
 # Planned software
 simple engineering software "kwbconfiguration" to setup new and extend existing KWB home automation system
@@ -69,10 +68,10 @@ simple engineering software "kwbconfiguration" to setup new and extend existing 
 - list existing modules
 - upload new firmware to modules
 - edit module registers
-- set functionality and sub-funcktionality of modules
+- set functionality and sub-functionality of modules
 - export Openhab Item configuration
 
 ### General
-- console based, so it can run on headless RasPi over SSH.
-- extendable, to be able to add grafical environment
+- 
+- extendable, to be able to add graphical environment
 
