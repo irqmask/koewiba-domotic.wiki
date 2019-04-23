@@ -13,8 +13,6 @@ Beispiele: (siehe auch Version Roadmap)
 - Markiesensteuerung
 
 # General TODO
-- extend rollershutter software to support more than one rollershutter
-- automatically reconnect, when socket connection was closed for every kwbrouter and kwbmqttgateway for kwb and mqtt communication
 
 # Planned modules
 - Multi-Rollershutter Controller (HW+sw)
@@ -34,7 +32,8 @@ no version has been released yet
       kwbfirmware (RS232 only), 
       kwbconfiguration (write/read register, read version, RS232 comm. only), 
       kwbrouter (RS232 to Ethernet only), 
-      kwbmqttgateway (simple messages), 
+      kwbmqttgateway (simple messages, 
+                      shall automatically reconnect when connection is lost)
 - description of "set blind position" use case
 - description of "set output" use case
 - blind control with timed action. "set blind position" use case applied
@@ -59,7 +58,7 @@ no version has been released yet
 
 4 
 - LED stripe control 2 channels
-- 5 channel bling control
+- 5 channel blind control: extend software to support more than one rollershutter
 - Documentytion of bus protocol
 
 # Planned software
